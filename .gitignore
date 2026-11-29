@@ -1,0 +1,13 @@
+# Python virtual environments & bytecode
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled C++ binaries & build artifacts
+*.exe
+build/
+
+# Local debug/error logs
+error.txt
+quantum_error.txt
